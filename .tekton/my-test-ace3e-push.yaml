@@ -282,7 +282,7 @@ spec:
         - name: name
           value: source-build
         - name: bundle
-          value: quay.io/mkosiarc_rhtap/source-build-task@sha256:55b9b3d7079c81118ca35fbfe7016a702344464cb7ff6f28dd9e1456ab3b9dd9
+          value: quay.io/mkosiarc_rhtap/source-build-task@sha256:bafe017177a71185e799a3c81c3d4e009430de0ea139a0b0e0b5380d8f182e5e
         - name: kind
           value: task
         resolver: bundles
